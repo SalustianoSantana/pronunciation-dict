@@ -2217,7 +2217,31 @@
         "o":  "Livesey",
         "l":  "pt",
         "cat":  "nome-proprio",
-        "c":  "Lívsi"
+        "c":  "Lívissi"
+    },
+    {
+        "o":  "Blandly",
+        "l":  "pt",
+        "cat":  "nome-proprio",
+        "c":  "Blândli"
+    },
+    {
+        "o":  "Redruth",
+        "l":  "pt",
+        "cat":  "nome-proprio",
+        "c":  "Rédrut"
+    },
+    {
+        "o":  "Hawke",
+        "l":  "pt",
+        "cat":  "nome-proprio",
+        "c":  "Róque"
+    },
+    {
+        "o":  "Arrow",
+        "l":  "pt",
+        "cat":  "nome-proprio",
+        "c":  "Arrou"
     },
     {
         "o":  "Trelawney",
@@ -3571,7 +3595,7 @@
     },
     {
         "o":  "Joyce",
-        "c":  "Djóis",
+        "c":  "Jóice",
         "l":  "en",
         "cat":  "nome"
     },
