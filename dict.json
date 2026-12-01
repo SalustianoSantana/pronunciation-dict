@@ -1329,7 +1329,7 @@
         "o":  "Hermione",
         "l":  "pt",
         "cat":  "estrangeirismo-ingles",
-        "c":  "Rermáioni"
+        "c":  "Ermáioni"
     },
     {
         "o":  "Hagrid",
@@ -5284,5 +5284,40 @@
         "c":  "Gâne",
         "l":  "en",
         "cat":  "nome"
+    },
+    {
+        "ov":  "Jon",
+        "c":  "Jóne",
+        "l":  "en",
+        "cat":  "nome",
+        "v":  "offline"
+    },
+    {
+        "ov":  "Robb",
+        "c":  "Rob",
+        "l":  "en",
+        "cat":  "nome",
+        "v":  "offline"
+    },
+    {
+        "ov":  "Dothraki",
+        "c":  "Dotráqui",
+        "l":  "en",
+        "cat":  "nome",
+        "v":  "offline"
+    },
+    {
+        "ov":  "Dothrakis",
+        "c":  "Dotráquis",
+        "l":  "en",
+        "cat":  "nome",
+        "v":  "offline"
+    },
+    {
+        "ov":  "Bran",
+        "c":  "Bráne",
+        "l":  "en",
+        "cat":  "nome",
+        "v":  "offline"
     }
 ]
