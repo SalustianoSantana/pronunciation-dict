@@ -5312,5 +5312,25 @@
         "l":  "en",
         "cat":  "nome",
         "v":  "offline"
+    },
+    {
+        "ov":  "portinha",
+        "c":  "portinha",
+        "l":  "pt",
+        "cat":  "diminutivo",
+        "v":  "online"
+    },
+    {
+        "ov":  "portinhas",
+        "c":  "portinhas",
+        "l":  "pt",
+        "cat":  "diminutivo",
+        "v":  "online"
+    },
+    {
+        "o":  "acetilsalicílico",
+        "c":  "acetil salicílico",
+        "l":  "pt",
+        "cat":  "termo"
     }
 ]
