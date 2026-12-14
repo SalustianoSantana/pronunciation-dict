@@ -1,5336 +1,5366 @@
 [
     {
-        "o":  "Sr.",
-        "c":  "senhor",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Sr.",
+        "c": "senhor",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Srs.",
-        "c":  "senhores",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Srs.",
+        "c": "senhores",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Sra.",
-        "c":  "senhora",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Sra.",
+        "c": "senhora",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Sras.",
-        "c":  "senhoras",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Sras.",
+        "c": "senhoras",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Srta.",
-        "c":  "senhorita",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Srta.",
+        "c": "senhorita",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Dr.",
-        "c":  "doutor",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Dr.",
+        "c": "doutor",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Dra.",
-        "c":  "doutora",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Dra.",
+        "c": "doutora",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Dras.",
-        "c":  "doutoras",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Dras.",
+        "c": "doutoras",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Prof.",
-        "c":  "professor",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Prof.",
+        "c": "professor",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Profa.",
-        "c":  "professora",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Profa.",
+        "c": "professora",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Av.",
-        "c":  "avenida",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Av.",
+        "c": "avenida",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "pág.",
-        "c":  "página",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "pág.",
+        "c": "página",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "págs.",
-        "c":  "páginas",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "págs.",
+        "c": "páginas",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "séc.",
-        "c":  "século",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "séc.",
+        "c": "século",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "cap.",
-        "c":  "capítulo",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "cap.",
+        "c": "capítulo",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "vol.",
-        "c":  "volume",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "vol.",
+        "c": "volume",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "ed.",
-        "c":  "edição",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "ed.",
+        "c": "edição",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "nº",
-        "c":  "número",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "nº",
+        "c": "número",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "S/A",
-        "c":  "sociedade anônima",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "S/A",
+        "c": "sociedade anônima",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "min.",
-        "c":  "minutos",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "min.",
+        "c": "minutos",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "hrs.",
-        "c":  "horas",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "hrs.",
+        "c": "horas",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Obs.:",
-        "c":  "observação",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Obs.:",
+        "c": "observação",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Ex.:",
-        "c":  "exemplo",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Ex.:",
+        "c": "exemplo",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Art.",
-        "c":  "artigo",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Art.",
+        "c": "artigo",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Tel.",
-        "c":  "telefone",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Tel.",
+        "c": "telefone",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Org.",
-        "c":  "organização",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "Org.",
+        "c": "organização",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "N.º",
-        "c":  "número",
-        "l":  "pt",
-        "cat":  "abreviatura"
+        "o": "N.º",
+        "c": "número",
+        "l": "pt",
+        "cat": "abreviatura"
     },
     {
-        "o":  "km",
-        "c":  "quilômetros",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "km",
+        "c": "quilômetros",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "kg",
-        "c":  "quilos",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "kg",
+        "c": "quilos",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "km/h",
-        "c":  "quilômetros por hora",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "km/h",
+        "c": "quilômetros por hora",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "cm",
-        "c":  "centímetros",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "cm",
+        "c": "centímetros",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "mm",
-        "c":  "milímetros",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "mm",
+        "c": "milímetros",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "m²",
-        "c":  "metros quadrados",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "m²",
+        "c": "metros quadrados",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "mg",
-        "c":  "miligramas",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "mg",
+        "c": "miligramas",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "MW",
-        "c":  "megawatts",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "MW",
+        "c": "megawatts",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "km²",
-        "c":  "quilômetros quadrados",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "km²",
+        "c": "quilômetros quadrados",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "ha",
-        "c":  "hectares",
-        "l":  "pt",
-        "cat":  "unidade"
+        "o": "ha",
+        "c": "hectares",
+        "l": "pt",
+        "cat": "unidade"
     },
     {
-        "o":  "1º",
-        "c":  "primeiro",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "1º",
+        "c": "primeiro",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "2º",
-        "c":  "segundo",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "2º",
+        "c": "segundo",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "3º",
-        "c":  "terceiro",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "3º",
+        "c": "terceiro",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "4º",
-        "c":  "quarto",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "4º",
+        "c": "quarto",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "5º",
-        "c":  "quinto",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "5º",
+        "c": "quinto",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "6º",
-        "c":  "sexto",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "6º",
+        "c": "sexto",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "7º",
-        "c":  "sétimo",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "7º",
+        "c": "sétimo",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "8º",
-        "c":  "oitavo",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "8º",
+        "c": "oitavo",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "9º",
-        "c":  "nono",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "9º",
+        "c": "nono",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "10º",
-        "c":  "décimo",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "10º",
+        "c": "décimo",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "11º",
-        "c":  "décimo primeiro",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "11º",
+        "c": "décimo primeiro",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "12º",
-        "c":  "décimo segundo",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "12º",
+        "c": "décimo segundo",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "13º",
-        "c":  "décimo terceiro",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "13º",
+        "c": "décimo terceiro",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "14º",
-        "c":  "décimo quarto",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "14º",
+        "c": "décimo quarto",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "15º",
-        "c":  "décimo quinto",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "15º",
+        "c": "décimo quinto",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "20º",
-        "c":  "vigésimo",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "20º",
+        "c": "vigésimo",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "30º",
-        "c":  "trigésimo",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "30º",
+        "c": "trigésimo",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "100º",
-        "c":  "centésimo",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "100º",
+        "c": "centésimo",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "1ª",
-        "c":  "primeira",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "1ª",
+        "c": "primeira",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "2ª",
-        "c":  "segunda",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "2ª",
+        "c": "segunda",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "3ª",
-        "c":  "terceira",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "3ª",
+        "c": "terceira",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "4ª",
-        "c":  "quarta",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "4ª",
+        "c": "quarta",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "5ª",
-        "c":  "quinta",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "5ª",
+        "c": "quinta",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "10ª",
-        "c":  "décima",
-        "l":  "pt",
-        "cat":  "ordinal"
+        "o": "10ª",
+        "c": "décima",
+        "l": "pt",
+        "cat": "ordinal"
     },
     {
-        "o":  "etc",
-        "c":  "etcetera",
-        "l":  "pt",
-        "cat":  "latim"
+        "o": "etc",
+        "c": "etcetera",
+        "l": "pt",
+        "cat": "latim"
     },
     {
-        "o":  "e.g.",
-        "c":  "por exemplo",
-        "l":  "en",
-        "cat":  "abreviatura"
+        "o": "e.g.",
+        "c": "por exemplo",
+        "l": "en",
+        "cat": "abreviatura"
     },
     {
-        "o":  "i.e.",
-        "c":  "isto é",
-        "l":  "en",
-        "cat":  "abreviatura"
+        "o": "i.e.",
+        "c": "isto é",
+        "l": "en",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Mr.",
-        "c":  "mister",
-        "l":  "en",
-        "cat":  "abreviatura"
+        "o": "Mr.",
+        "c": "mister",
+        "l": "en",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Mrs.",
-        "c":  "missis",
-        "l":  "en",
-        "cat":  "abreviatura"
+        "o": "Mrs.",
+        "c": "missis",
+        "l": "en",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Ms.",
-        "c":  "mis",
-        "l":  "en",
-        "cat":  "abreviatura"
+        "o": "Ms.",
+        "c": "mis",
+        "l": "en",
+        "cat": "abreviatura"
     },
     {
-        "o":  "Madame",
-        "c":  "madam",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "Madame",
+        "c": "madam",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "Mademoiselle",
-        "c":  "madmoizel",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "Mademoiselle",
+        "c": "madmoizel",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "Monsieur",
-        "c":  "missiô",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "Monsieur",
+        "c": "missiô",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "déjà vu",
-        "c":  "dejavu",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "déjà vu",
+        "c": "dejavu",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "croissant",
-        "c":  "cruassã",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "croissant",
+        "c": "cruassã",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "rendez-vous",
-        "c":  "randevu",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "rendez-vous",
+        "c": "randevu",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "château",
-        "c":  "chatô",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "château",
+        "c": "chatô",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "fiancé",
-        "c":  "fiansê",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "fiancé",
+        "c": "fiansê",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "fiancée",
-        "c":  "fiansê",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "fiancée",
+        "c": "fiansê",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "boulevard",
-        "c":  "bulivár",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances"
+        "o": "boulevard",
+        "c": "bulivár",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     },
     {
-        "o":  "weekend",
-        "c":  "uíquend",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "weekend",
+        "c": "uíquend",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "flashback",
-        "c":  "fléshbaque",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "flashback",
+        "c": "fléshbaque",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "hobby",
-        "c":  "óbi",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "hobby",
+        "c": "óbi",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "shopping",
-        "c":  "chópingue",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "shopping",
+        "c": "chópingue",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "jazz",
-        "c":  "djéz",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "jazz",
+        "c": "djéz",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "whisky",
-        "c":  "uísci",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "whisky",
+        "c": "uísci",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "whiskey",
-        "c":  "uísci",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "whiskey",
+        "c": "uísci",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "baby",
-        "c":  "bêbi",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "baby",
+        "c": "bêbi",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "darling",
-        "c":  "dárling",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "darling",
+        "c": "dárling",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "Lady",
-        "c":  "lêdi",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles"
+        "o": "Lady",
+        "c": "lêdi",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
     },
     {
-        "o":  "señor",
-        "c":  "senhor",
-        "l":  "pt",
-        "cat":  "estrangeirismo-espanhol"
+        "o": "señor",
+        "c": "senhor",
+        "l": "pt",
+        "cat": "estrangeirismo-espanhol"
     },
     {
-        "o":  "señorita",
-        "c":  "senhorita",
-        "l":  "pt",
-        "cat":  "estrangeirismo-espanhol"
+        "o": "señorita",
+        "c": "senhorita",
+        "l": "pt",
+        "cat": "estrangeirismo-espanhol"
     },
     {
-        "o":  "hasta",
-        "c":  "asta",
-        "l":  "pt",
-        "cat":  "estrangeirismo-espanhol"
+        "o": "hasta",
+        "c": "asta",
+        "l": "pt",
+        "cat": "estrangeirismo-espanhol"
     },
     {
-        "o":  "depressa",
-        "c":  "depréssa",
-        "l":  "pt",
-        "cat":  "advérbio"
+        "o": "depressa",
+        "c": "depréssa",
+        "l": "pt",
+        "cat": "advérbio"
     },
     {
-        "o":  "conservavam",
-        "c":  "conservávam",
-        "l":  "pt",
-        "cat":  "verbo"
+        "o": "conservavam",
+        "c": "conservávam",
+        "l": "pt",
+        "cat": "verbo"
     },
     {
-        "o":  "abelhinha",
-        "c":  "abelhínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "abelhinha",
+        "c": "abelhínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "animalzinho",
-        "c":  "animalzínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "animalzinho",
+        "c": "animalzínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "avezinha",
-        "c":  "avezínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "avezinha",
+        "c": "avezínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "banquinho",
-        "c":  "banquínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "banquinho",
+        "c": "banquínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "baratinho",
-        "c":  "baratínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "baratinho",
+        "c": "baratínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "barulhinho",
-        "c":  "barulhínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "barulhinho",
+        "c": "barulhínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "bichinho",
-        "c":  "bichínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "bichinho",
+        "c": "bichínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "birrinha",
-        "c":  "birrínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "birrinha",
+        "c": "birrínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "bocadinho",
-        "c":  "bocadínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "bocadinho",
+        "c": "bocadínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "bolinho",
-        "c":  "bolínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "bolinho",
+        "c": "bolínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "bonitinho",
-        "c":  "bonitínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "bonitinho",
+        "c": "bonitínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "cachorrinho",
-        "c":  "cachorrínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "cachorrinho",
+        "c": "cachorrínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "caderninho",
-        "c":  "cadernínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "caderninho",
+        "c": "cadernínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "caixinha",
-        "c":  "caixínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "caixinha",
+        "c": "caixínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "camarãozinho",
-        "c":  "camarãozínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "camarãozinho",
+        "c": "camarãozínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "Caranguejinha",
-        "c":  "Caranguejínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "Caranguejinha",
+        "c": "Caranguejínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "carrinho",
-        "c":  "carrínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "carrinho",
+        "c": "carrínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "casinha",
-        "c":  "casínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "casinha",
+        "c": "casínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "cestinho",
-        "c":  "cestínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "cestinho",
+        "c": "cestínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "chavezinha",
-        "c":  "chavezínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "chavezinha",
+        "c": "chavezínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "chutinho",
-        "c":  "chutínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "chutinho",
+        "c": "chutínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "coisinha",
-        "c":  "coisínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "coisinha",
+        "c": "coisínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "Coitadinho",
-        "c":  "Coitadínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "Coitadinho",
+        "c": "Coitadínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "criancinha",
-        "c":  "criancínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "criancinha",
+        "c": "criancínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "criaturinha",
-        "c":  "criaturínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "criaturinha",
+        "c": "criaturínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "devagarinho",
-        "c":  "devagarínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "devagarinho",
+        "c": "devagarínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "fraquinho",
-        "c":  "fraquínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "fraquinho",
+        "c": "fraquínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "garrafinha",
-        "c":  "garrafínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "garrafinha",
+        "c": "garrafínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "gritinho",
-        "c":  "gritínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "gritinho",
+        "c": "gritínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "igualzinho",
-        "c":  "igualzínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "igualzinho",
+        "c": "igualzínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "inteirinho",
-        "c":  "inteirínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "inteirinho",
+        "c": "inteirínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "irmãzinha",
-        "c":  "irmãzínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "irmãzinha",
+        "c": "irmãzínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "jeitinho",
-        "c":  "jeitínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "jeitinho",
+        "c": "jeitínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "juradinho",
-        "c":  "juradínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "juradinho",
+        "c": "juradínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "lagartinho",
-        "c":  "lagartínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "lagartinho",
+        "c": "lagartínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "latidinho",
-        "c":  "latidínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "latidinho",
+        "c": "latidínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "livrinho",
-        "c":  "livrínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "livrinho",
+        "c": "livrínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "menininho",
-        "c":  "meninínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "menininho",
+        "c": "meninínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "mesinha",
-        "c":  "mesínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "mesinha",
+        "c": "mesínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "morceguinho",
-        "c":  "morceguínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "morceguinho",
+        "c": "morceguínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "nadinha",
-        "c":  "nadínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "nadinha",
+        "c": "nadínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "palavrinha",
-        "c":  "palavrínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "palavrinha",
+        "c": "palavrínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "passarinho",
-        "c":  "passarínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "passarinho",
+        "c": "passarínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "patrãozinho",
-        "c":  "patrãozínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "patrãozinho",
+        "c": "patrãozínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "pedacinho",
-        "c":  "pedacínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "pedacinho",
+        "c": "pedacínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "pequenininha",
-        "c":  "pequeninínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "pequenininha",
+        "c": "pequeninínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "pontinha",
-        "c":  "pontínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "pontinha",
+        "c": "pontínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "portinha",
-        "c":  "portínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "portinha",
+        "c": "portínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "pouquinho",
-        "c":  "pouquínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "pouquinho",
+        "c": "pouquínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "quartinho",
-        "c":  "quartínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "quartinho",
+        "c": "quartínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "queixinho",
-        "c":  "queixínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "queixinho",
+        "c": "queixínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "quentinha",
-        "c":  "quentínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "quentinha",
+        "c": "quentínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "redondinho",
-        "c":  "redondínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "redondinho",
+        "c": "redondínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "risadinha",
-        "c":  "risadínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "risadinha",
+        "c": "risadínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "sozinha",
-        "c":  "sózínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "sozinha",
+        "c": "sózínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "sozinho",
-        "c":  "sózínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "sozinho",
+        "c": "sózínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "tabelinha",
-        "c":  "tabelínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "tabelinha",
+        "c": "tabelínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "tantinho",
-        "c":  "tantínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "tantinho",
+        "c": "tantínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "terrierzinho",
-        "c":  "terrierzínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "terrierzinho",
+        "c": "terrierzínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "velhinha",
-        "c":  "velhínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "velhinha",
+        "c": "velhínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "voozinho",
-        "c":  "voozínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "voozinho",
+        "c": "voozínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "vozinha",
-        "c":  "vozínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "vozinha",
+        "c": "vozínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "media",
-        "c":  "medía",
-        "l":  "pt",
-        "cat":  "verbo"
+        "o": "media",
+        "c": "medía",
+        "l": "pt",
+        "cat": "verbo"
     },
     {
-        "o":  "sabia",
-        "c":  "sabía",
-        "l":  "pt",
-        "cat":  "verbo"
+        "o": "sabia",
+        "c": "sabía",
+        "l": "pt",
+        "cat": "verbo"
     },
     {
-        "o":  "lia",
-        "c":  "lía",
-        "l":  "pt",
-        "cat":  "verbo"
+        "o": "lia",
+        "c": "lía",
+        "l": "pt",
+        "cat": "verbo"
     },
     {
-        "o":  "parodia",
-        "c":  "parodía",
-        "l":  "pt",
-        "cat":  "verbo"
+        "o": "parodia",
+        "c": "parodía",
+        "l": "pt",
+        "cat": "verbo"
     },
     {
-        "o":  "peixinhos",
-        "c":  "peixínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "peixinhos",
+        "c": "peixínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "porquinhos",
-        "c":  "porquínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "porquinhos",
+        "c": "porquínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "bolinhos",
-        "c":  "bolínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "bolinhos",
+        "c": "bolínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "sozinhos",
-        "c":  "sózínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "sozinhos",
+        "c": "sózínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "luzinha",
-        "c":  "luzínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "luzinha",
+        "c": "luzínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "passarinhos",
-        "c":  "passarínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "passarinhos",
+        "c": "passarínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "pedrinhas",
-        "c":  "pedrínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "pedrinhas",
+        "c": "pedrínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "bichinhos",
-        "c":  "bichínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "bichinhos",
+        "c": "bichínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "escrivaninha",
-        "c":  "escrivanínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "escrivaninha",
+        "c": "escrivanínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "historinhas",
-        "c":  "historínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "historinhas",
+        "c": "historínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "pezinhos",
-        "c":  "pezínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "pezinhos",
+        "c": "pezínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "luvinhas",
-        "c":  "luvínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "luvinhas",
+        "c": "luvínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "olhinhos",
-        "c":  "olhínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "olhinhos",
+        "c": "olhínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "tapinhas",
-        "c":  "tapínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "tapinhas",
+        "c": "tapínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "patinhas",
-        "c":  "patínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "patinhas",
+        "c": "patínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "gritinhos",
-        "c":  "gritínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "gritinhos",
+        "c": "gritínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "rodinhas",
-        "c":  "rodínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "rodinhas",
+        "c": "rodínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "queridinhos",
-        "c":  "queridínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "queridinhos",
+        "c": "queridínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "fraquinhas",
-        "c":  "fraquínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "fraquinhas",
+        "c": "fraquínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "mãozinhas",
-        "c":  "mãozínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "mãozinhas",
+        "c": "mãozínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "criancinhas",
-        "c":  "criancínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "criancinhas",
+        "c": "criancínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "casinhas",
-        "c":  "casínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "casinhas",
+        "c": "casínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "toninha",
-        "c":  "tonínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "toninha",
+        "c": "tonínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "andorinha",
-        "c":  "andorínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "andorinha",
+        "c": "andorínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "doninha",
-        "c":  "donínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "doninha",
+        "c": "donínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "sobrinha",
-        "c":  "sobrínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "sobrinha",
+        "c": "sobrínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "manhãzinha",
-        "c":  "manhãzínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "manhãzinha",
+        "c": "manhãzínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "baixinhos",
-        "c":  "baixínhos",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "baixinhos",
+        "c": "baixínhos",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "noitinha",
-        "c":  "noitínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "noitinha",
+        "c": "noitínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "estradinha",
-        "c":  "estradínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "estradinha",
+        "c": "estradínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "provinha",
-        "c":  "provínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "provinha",
+        "c": "provínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "bonequinhas",
-        "c":  "bonequínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "bonequinhas",
+        "c": "bonequínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "madrinha",
-        "c":  "madrínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "madrinha",
+        "c": "madrínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "feitorzinho",
-        "c":  "feitorzínho",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "feitorzinho",
+        "c": "feitorzínho",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "irmãzinhas",
-        "c":  "irmãzínhas",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "irmãzinhas",
+        "c": "irmãzínhas",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "cidadezinha",
-        "c":  "cidadezínha",
-        "l":  "pt",
-        "cat":  "diminutivo"
+        "o": "cidadezinha",
+        "c": "cidadezínha",
+        "l": "pt",
+        "cat": "diminutivo"
     },
     {
-        "o":  "Gjorg",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Djorg"
+        "o": "Gjorg",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Djorg"
     },
     {
-        "o":  "Berisha",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Berísha"
+        "o": "Berisha",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Berísha"
     },
     {
-        "o":  "Kanun",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Kanún"
+        "o": "Kanun",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Kanún"
     },
     {
-        "o":  "Binak",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Binák"
+        "o": "Binak",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Binák"
     },
     {
-        "o":  "Tirana",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Tiraná"
+        "o": "Tirana",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Tiraná"
     },
     {
-        "o":  "Zef",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Zéf"
+        "o": "Zef",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Zéf"
     },
     {
-        "o":  "Gjorg Berisha",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Djorg Berícha"
+        "o": "Gjorg Berisha",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Djorg Berícha"
     },
     {
-        "o":  "Kryeqy q",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Kryeqyq"
+        "o": "Kryeqy q",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Kryeqyq"
     },
     {
-        "o":  "Kry eqyq",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Kryeqyq"
+        "o": "Kry eqyq",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Kryeqyq"
     },
     {
-        "o":  "Kry eqy q",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Kryeqyq"
+        "o": "Kry eqy q",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Kryeqyq"
     },
     {
-        "o":  "ranger",
-        "l":  "pt",
-        "cat":  "confusao-ingles",
-        "c":  "ranjér"
+        "o": "ranger",
+        "l": "pt",
+        "cat": "confusao-ingles",
+        "c": "ranjér"
     },
     {
-        "o":  "Os",
-        "l":  "pt",
-        "cat":  "sigla-falsa",
-        "c":  "os"
+        "o": "Os",
+        "l": "pt",
+        "cat": "sigla-falsa",
+        "c": "os"
     },
     {
-        "o":  "Hamlet",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Rámlet"
+        "o": "Hamlet",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Rámlet"
     },
     {
-        "o":  "Macbeth",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Mécbéf"
+        "o": "Macbeth",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Mécbéf"
     },
     {
-        "o":  "Shakespeare",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Xêikspir"
+        "o": "Shakespeare",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Xêikspir"
     },
     {
-        "o":  "Othello",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Otélo"
+        "o": "Othello",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Otélo"
     },
     {
-        "o":  "Sherlock",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Xérloque"
+        "o": "Sherlock",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Xérloque"
     },
     {
-        "o":  "Holmes",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Rôums"
+        "o": "Holmes",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Rôums"
     },
     {
-        "o":  "Watson",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Uótson"
+        "o": "Watson",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Uótson"
     },
     {
-        "o":  "Dickens",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Díquens"
+        "o": "Dickens",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Díquens"
     },
     {
-        "o":  "Hemingway",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Rêminguei"
+        "o": "Hemingway",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Rêminguei"
     },
     {
-        "o":  "Wilde",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Uáild"
+        "o": "Wilde",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Uáild"
     },
     {
-        "o":  "Hyde",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Ráid"
+        "o": "Hyde",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Ráid"
     },
     {
-        "o":  "Jekyll",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Djékil"
+        "o": "Jekyll",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Djékil"
     },
     {
-        "o":  "Tolkien",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Tólquin"
+        "o": "Tolkien",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Tólquin"
     },
     {
-        "o":  "Hobbit",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Róbit"
+        "o": "Hobbit",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Róbit"
     },
     {
-        "o":  "Harry",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Réri"
+        "o": "Harry",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Réri"
     },
     {
-        "o":  "Hermione",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Ermáioni"
+        "o": "Hermione",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Ermáioni"
     },
     {
-        "o":  "Hagrid",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Rágrid"
+        "o": "Hagrid",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Rágrid"
     },
     {
-        "o":  "Churchill",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Tchértchil"
+        "o": "Churchill",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Tchértchil"
     },
     {
-        "o":  "Newton",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Níuton"
+        "o": "Newton",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Níuton"
     },
     {
-        "o":  "Washington",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Uóchinton"
+        "o": "Washington",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Uóchinton"
     },
     {
-        "o":  "Hollywood",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Róliud"
+        "o": "Hollywood",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Róliud"
     },
     {
-        "o":  "Oxford",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Ócsford"
+        "o": "Oxford",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Ócsford"
     },
     {
-        "o":  "Cambridge",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Quêimbridj"
+        "o": "Cambridge",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Quêimbridj"
     },
     {
-        "o":  "Manhattan",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Menréten"
+        "o": "Manhattan",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Menréten"
     },
     {
-        "o":  "Brooklyn",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Brúclin"
+        "o": "Brooklyn",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Brúclin"
     },
     {
-        "o":  "Disney",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Dísnei"
+        "o": "Disney",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Dísnei"
     },
     {
-        "o":  "New York",
-        "l":  "pt",
-        "cat":  "estrangeirismo-ingles",
-        "c":  "Niu Iórque"
+        "o": "New York",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles",
+        "c": "Niu Iórque"
     },
     {
-        "o":  "Frankenstein",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Frânquenstáin"
+        "o": "Frankenstein",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Frânquenstáin"
     },
     {
-        "o":  "Freud",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Fróid"
+        "o": "Freud",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Fróid"
     },
     {
-        "o":  "Nietzsche",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Nítche"
+        "o": "Nietzsche",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Nítche"
     },
     {
-        "o":  "Goethe",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Guête"
+        "o": "Goethe",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Guête"
     },
     {
-        "o":  "Hegel",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Rêguel"
+        "o": "Hegel",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Rêguel"
     },
     {
-        "o":  "Heidegger",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Ráidéguer"
+        "o": "Heidegger",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Ráidéguer"
     },
     {
-        "o":  "Hitler",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Rítler"
+        "o": "Hitler",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Rítler"
     },
     {
-        "o":  "Beethoven",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Bêtôven"
+        "o": "Beethoven",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Bêtôven"
     },
     {
-        "o":  "Wagner",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Vágner"
+        "o": "Wagner",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Vágner"
     },
     {
-        "o":  "Einstein",
-        "l":  "pt",
-        "cat":  "estrangeirismo-alemao",
-        "c":  "Áinstáin"
+        "o": "Einstein",
+        "l": "pt",
+        "cat": "estrangeirismo-alemao",
+        "c": "Áinstáin"
     },
     {
-        "o":  "Chopin",
-        "l":  "pt",
-        "cat":  "estrangeirismo-frances",
-        "c":  "Xopân"
+        "o": "Chopin",
+        "l": "pt",
+        "cat": "estrangeirismo-frances",
+        "c": "Xopân"
     },
     {
-        "o":  "dominio publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "domínio público"
+        "o": "dominio publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "domínio público"
     },
     {
-        "o":  "domínio publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "domínio público"
+        "o": "domínio publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "domínio público"
     },
     {
-        "o":  "dominio público",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "domínio público"
+        "o": "dominio público",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "domínio público"
     },
     {
-        "o":  "o publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "o público"
+        "o": "o publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "o público"
     },
     {
-        "o":  "ao publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "ao público"
+        "o": "ao publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "ao público"
     },
     {
-        "o":  "do publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "do público"
+        "o": "do publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "do público"
     },
     {
-        "o":  "pelo publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "pelo público"
+        "o": "pelo publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "pelo público"
     },
     {
-        "o":  "em publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "em público"
+        "o": "em publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "em público"
     },
     {
-        "o":  "no publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "no público"
+        "o": "no publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "no público"
     },
     {
-        "o":  "grande publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "grande público"
+        "o": "grande publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "grande público"
     },
     {
-        "o":  "publico-alvo",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "público-alvo"
+        "o": "publico-alvo",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "público-alvo"
     },
     {
-        "o":  "publico alvo",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "público alvo"
+        "o": "publico alvo",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "público alvo"
     },
     {
-        "o":  "poder publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "poder público"
+        "o": "poder publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "poder público"
     },
     {
-        "o":  "setor publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "setor público"
+        "o": "setor publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "setor público"
     },
     {
-        "o":  "servico publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "serviço público"
+        "o": "servico publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "serviço público"
     },
     {
-        "o":  "serviço publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "serviço público"
+        "o": "serviço publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "serviço público"
     },
     {
-        "o":  "servidor publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "servidor público"
+        "o": "servidor publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "servidor público"
     },
     {
-        "o":  "funcionario publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "funcionário público"
+        "o": "funcionario publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "funcionário público"
     },
     {
-        "o":  "funcionário publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "funcionário público"
+        "o": "funcionário publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "funcionário público"
     },
     {
-        "o":  "ministerio publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "ministério público"
+        "o": "ministerio publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "ministério público"
     },
     {
-        "o":  "ministério publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "ministério público"
+        "o": "ministério publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "ministério público"
     },
     {
-        "o":  "orgao publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "órgão público"
+        "o": "orgao publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "órgão público"
     },
     {
-        "o":  "órgão publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "órgão público"
+        "o": "órgão publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "órgão público"
     },
     {
-        "o":  "interesse publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "interesse público"
+        "o": "interesse publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "interesse público"
     },
     {
-        "o":  "ensino publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "ensino público"
+        "o": "ensino publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "ensino público"
     },
     {
-        "o":  "transporte publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "transporte público"
+        "o": "transporte publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "transporte público"
     },
     {
-        "o":  "cargo publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "cargo público"
+        "o": "cargo publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "cargo público"
     },
     {
-        "o":  "espaco publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "espaço público"
+        "o": "espaco publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "espaço público"
     },
     {
-        "o":  "espaço publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "espaço público"
+        "o": "espaço publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "espaço público"
     },
     {
-        "o":  "concurso publico",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "concurso público"
+        "o": "concurso publico",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "concurso público"
     },
     {
-        "o":  "via publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "via pública"
+        "o": "via publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "via pública"
     },
     {
-        "o":  "saude publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "saúde pública"
+        "o": "saude publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "saúde pública"
     },
     {
-        "o":  "saúde publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "saúde pública"
+        "o": "saúde publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "saúde pública"
     },
     {
-        "o":  "opiniao publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "opinião pública"
+        "o": "opiniao publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "opinião pública"
     },
     {
-        "o":  "opinião publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "opinião pública"
+        "o": "opinião publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "opinião pública"
     },
     {
-        "o":  "segurança publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "segurança pública"
+        "o": "segurança publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "segurança pública"
     },
     {
-        "o":  "seguranca publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "segurança pública"
+        "o": "seguranca publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "segurança pública"
     },
     {
-        "o":  "escola publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "escola pública"
+        "o": "escola publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "escola pública"
     },
     {
-        "o":  "politica publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "política pública"
+        "o": "politica publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "política pública"
     },
     {
-        "o":  "política publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "política pública"
+        "o": "política publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "política pública"
     },
     {
-        "o":  "administracao publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "administração pública"
+        "o": "administracao publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "administração pública"
     },
     {
-        "o":  "administração publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "administração pública"
+        "o": "administração publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "administração pública"
     },
     {
-        "o":  "coisa publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "coisa pública"
+        "o": "coisa publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "coisa pública"
     },
     {
-        "o":  "rede publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "rede pública"
+        "o": "rede publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "rede pública"
     },
     {
-        "o":  "praça publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "praça pública"
+        "o": "praça publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "praça pública"
     },
     {
-        "o":  "praca publica",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "praça pública"
+        "o": "praca publica",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "praça pública"
     },
     {
-        "o":  "dominio",
-        "l":  "pt",
-        "cat":  "acento-faltando",
-        "c":  "domínio"
+        "o": "dominio",
+        "l": "pt",
+        "cat": "acento-faltando",
+        "c": "domínio"
     },
     {
-        "o":  "expandir",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandir"
+        "o": "expandir",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandir"
     },
     {
-        "o":  "expande",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espande"
+        "o": "expande",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espande"
     },
     {
-        "o":  "expandem",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandem"
+        "o": "expandem",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandem"
     },
     {
-        "o":  "expando",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espando"
+        "o": "expando",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espando"
     },
     {
-        "o":  "expandiu",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandiu"
+        "o": "expandiu",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandiu"
     },
     {
-        "o":  "expandiram",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandiram"
+        "o": "expandiram",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandiram"
     },
     {
-        "o":  "expandia",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandía"
+        "o": "expandia",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandía"
     },
     {
-        "o":  "expandiam",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandíam"
+        "o": "expandiam",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandíam"
     },
     {
-        "o":  "expandira",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandira"
+        "o": "expandira",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandira"
     },
     {
-        "o":  "expandirá",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandirá"
+        "o": "expandirá",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandirá"
     },
     {
-        "o":  "expandirão",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandirão"
+        "o": "expandirão",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandirão"
     },
     {
-        "o":  "expandiria",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandiria"
+        "o": "expandiria",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandiria"
     },
     {
-        "o":  "expandisse",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandisse"
+        "o": "expandisse",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandisse"
     },
     {
-        "o":  "expandindo",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandindo"
+        "o": "expandindo",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandindo"
     },
     {
-        "o":  "expandido",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandido"
+        "o": "expandido",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandido"
     },
     {
-        "o":  "expandida",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandida"
+        "o": "expandida",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandida"
     },
     {
-        "o":  "expandidos",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandidos"
+        "o": "expandidos",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandidos"
     },
     {
-        "o":  "expandidas",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandidas"
+        "o": "expandidas",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandidas"
     },
     {
-        "o":  "expandir-se",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espandir-se"
+        "o": "expandir-se",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espandir-se"
     },
     {
-        "o":  "expansão",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espansão"
+        "o": "expansão",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espansão"
     },
     {
-        "o":  "expansões",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espansões"
+        "o": "expansões",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espansões"
     },
     {
-        "o":  "expansivo",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espansivo"
+        "o": "expansivo",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espansivo"
     },
     {
-        "o":  "expansiva",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espansiva"
+        "o": "expansiva",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espansiva"
     },
     {
-        "o":  "expansivos",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espansivos"
+        "o": "expansivos",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espansivos"
     },
     {
-        "o":  "expansivas",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espansivas"
+        "o": "expansivas",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espansivas"
     },
     {
-        "o":  "expansionismo",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espansionismo"
+        "o": "expansionismo",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espansionismo"
     },
     {
-        "o":  "expansionista",
-        "l":  "pt",
-        "cat":  "x-com-som-de-s",
-        "c":  "espansionista"
+        "o": "expansionista",
+        "l": "pt",
+        "cat": "x-com-som-de-s",
+        "c": "espansionista"
     },
     {
-        "o":  "soltaram",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "soltáram"
+        "o": "soltaram",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "soltáram"
     },
     {
-        "o":  "penetrem",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "penétrem"
+        "o": "penetrem",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "penétrem"
     },
     {
-        "o":  "penetre",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "penétre"
+        "o": "penetre",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "penétre"
     },
     {
-        "o":  "penetres",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "penétres"
+        "o": "penetres",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "penétres"
     },
     {
-        "o":  "penetra",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "penétra"
+        "o": "penetra",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "penétra"
     },
     {
-        "o":  "penetras",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "penétras"
+        "o": "penetras",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "penétras"
     },
     {
-        "o":  "penetram",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "penétram"
+        "o": "penetram",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "penétram"
     },
     {
-        "o":  "penetro",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "penétro"
+        "o": "penetro",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "penétro"
     },
     {
-        "o":  "suprema",
-        "l":  "pt",
-        "cat":  "vogal-fechada",
-        "c":  "suprêma"
+        "o": "suprema",
+        "l": "pt",
+        "cat": "vogal-fechada",
+        "c": "suprêma"
     },
     {
-        "o":  "supremas",
-        "l":  "pt",
-        "cat":  "vogal-fechada",
-        "c":  "suprêmas"
+        "o": "supremas",
+        "l": "pt",
+        "cat": "vogal-fechada",
+        "c": "suprêmas"
     },
     {
-        "o":  "principesca",
-        "l":  "pt",
-        "cat":  "vogal-fechada",
-        "c":  "principêsca"
+        "o": "principesca",
+        "l": "pt",
+        "cat": "vogal-fechada",
+        "c": "principêsca"
     },
     {
-        "o":  "principescas",
-        "l":  "pt",
-        "cat":  "vogal-fechada",
-        "c":  "principêscas"
+        "o": "principescas",
+        "l": "pt",
+        "cat": "vogal-fechada",
+        "c": "principêscas"
     },
     {
-        "o":  "principesco",
-        "l":  "pt",
-        "cat":  "vogal-fechada",
-        "c":  "principêsco"
+        "o": "principesco",
+        "l": "pt",
+        "cat": "vogal-fechada",
+        "c": "principêsco"
     },
     {
-        "o":  "principescos",
-        "l":  "pt",
-        "cat":  "vogal-fechada",
-        "c":  "principêscos"
+        "o": "principescos",
+        "l": "pt",
+        "cat": "vogal-fechada",
+        "c": "principêscos"
     },
     {
-        "o":  "designem",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "desígnem"
+        "o": "designem",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "desígnem"
     },
     {
-        "o":  "paisagem",
-        "l":  "pt",
-        "cat":  "s-com-som-de-z",
-        "c":  "paizágem"
+        "o": "paisagem",
+        "l": "pt",
+        "cat": "s-com-som-de-z",
+        "c": "paizágem"
     },
     {
-        "o":  "paisagens",
-        "l":  "pt",
-        "cat":  "s-com-som-de-z",
-        "c":  "paizágens"
+        "o": "paisagens",
+        "l": "pt",
+        "cat": "s-com-som-de-z",
+        "c": "paizágens"
     },
     {
-        "o":  "debilmente",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "débilmente"
+        "o": "debilmente",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "débilmente"
     },
     {
-        "o":  "pendia",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "pendía"
+        "o": "pendia",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "pendía"
     },
     {
-        "o":  "pendiam",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "pendíam"
+        "o": "pendiam",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "pendíam"
     },
     {
-        "o":  "valiam",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "valíam"
+        "o": "valiam",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "valíam"
     },
     {
-        "o":  "atiçavam",
-        "l":  "pt",
-        "cat":  "verbo",
-        "c":  "atiçávam"
+        "o": "atiçavam",
+        "l": "pt",
+        "cat": "verbo",
+        "c": "atiçávam"
     },
     {
-        "o":  "psiu",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "pissiu"
+        "o": "psiu",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "pissiu"
     },
     {
-        "o":  "apeou",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "apeôu"
+        "o": "apeou",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "apeôu"
     },
     {
-        "o":  "rostos",
-        "l":  "pt",
-        "cat":  "vogal-fechada",
-        "c":  "rôstos"
+        "o": "rostos",
+        "l": "pt",
+        "cat": "vogal-fechada",
+        "c": "rôstos"
     },
     {
-        "o":  "exigia",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "exigía"
+        "o": "exigia",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "exigía"
     },
     {
-        "o":  "exigiam",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "exigíam"
+        "o": "exigiam",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "exigíam"
     },
     {
-        "o":  "recheada",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "rechiada"
+        "o": "recheada",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "rechiada"
     },
     {
-        "o":  "recheado",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "rechiado"
+        "o": "recheado",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "rechiado"
     },
     {
-        "o":  "recheadas",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "rechiadas"
+        "o": "recheadas",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "rechiadas"
     },
     {
-        "o":  "recheados",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "rechiados"
+        "o": "recheados",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "rechiados"
     },
     {
-        "o":  "afastem",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "afástem"
+        "o": "afastem",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "afástem"
     },
     {
-        "o":  "morram",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "mórrão"
+        "o": "morram",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "mórrão"
     },
     {
-        "o":  "aplacar",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "a‑placar"
+        "o": "aplacar",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "a‑placar"
     },
     {
-        "o":  "flamejava",
-        "l":  "pt",
-        "cat":  "confusao-ingles",
-        "c":  "flamejáva"
+        "o": "flamejava",
+        "l": "pt",
+        "cat": "confusao-ingles",
+        "c": "flamejáva"
     },
     {
-        "o":  "flamejavam",
-        "l":  "pt",
-        "cat":  "confusao-ingles",
-        "c":  "flamejávam"
+        "o": "flamejavam",
+        "l": "pt",
+        "cat": "confusao-ingles",
+        "c": "flamejávam"
     },
     {
-        "o":  "ingênuo",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "injénuo"
+        "o": "ingênuo",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "injénuo"
     },
     {
-        "o":  "ingênua",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "injénua"
+        "o": "ingênua",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "injénua"
     },
     {
-        "o":  "ingênuos",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "injénuos"
+        "o": "ingênuos",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "injénuos"
     },
     {
-        "o":  "ingênuas",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "injénuas"
+        "o": "ingênuas",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "injénuas"
     },
     {
-        "o":  "reviravolta",
-        "l":  "pt",
-        "cat":  "vogal-aberta",
-        "c":  "reviravólta"
+        "o": "reviravolta",
+        "l": "pt",
+        "cat": "vogal-aberta",
+        "c": "reviravólta"
     },
     {
-        "o":  "reviravoltas",
-        "l":  "pt",
-        "cat":  "vogal-aberta",
-        "c":  "reviravóltas"
+        "o": "reviravoltas",
+        "l": "pt",
+        "cat": "vogal-aberta",
+        "c": "reviravóltas"
     },
     {
-        "o":  "sozinhas",
-        "l":  "pt",
-        "cat":  "diminutivo",
-        "c":  "sózínhas"
+        "o": "sozinhas",
+        "l": "pt",
+        "cat": "diminutivo",
+        "c": "sózínhas"
     },
     {
-        "o":  "cansando",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "cansândo"
+        "o": "cansando",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "cansândo"
     },
     {
-        "o":  "oferecesse",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "oferecêsse"
+        "o": "oferecesse",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "oferecêsse"
     },
     {
-        "o":  "afrouxassem",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "afrouchássem"
+        "o": "afrouxassem",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "afrouchássem"
     },
     {
-        "o":  "desfechou",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "desfêchou"
+        "o": "desfechou",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "desfêchou"
     },
     {
-        "o":  "malcheirosos",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "mau-cheirósus"
+        "o": "malcheirosos",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "mau-cheirósus"
     },
     {
-        "o":  "retorquiu",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "retorquíu"
+        "o": "retorquiu",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "retorquíu"
     },
     {
-        "o":  "sucedia",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "sucedía"
+        "o": "sucedia",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "sucedía"
     },
     {
-        "o":  "lívido",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "lívi-do"
+        "o": "lívido",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "lívi-do"
     },
     {
-        "o":  "Livesey",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Lívissi"
+        "o": "Livesey",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Lívissi"
     },
     {
-        "o":  "Blandly",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Blândli"
+        "o": "Blandly",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Blândli"
     },
     {
-        "o":  "Redruth",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Rédrut"
+        "o": "Redruth",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Rédrut"
     },
     {
-        "o":  "Hawke",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Róque"
+        "o": "Hawke",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Róque"
     },
     {
-        "o":  "Arrow",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Arrou"
+        "o": "Arrow",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Arrou"
     },
     {
-        "o":  "Trelawney",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Trelóni"
+        "o": "Trelawney",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Trelóni"
     },
     {
-        "o":  "Trelawnev",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Trelóni"
+        "o": "Trelawnev",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Trelóni"
     },
     {
-        "o":  "Hawkins",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Róquins"
+        "o": "Hawkins",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Róquins"
     },
     {
-        "o":  "Smollett",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Smólet"
+        "o": "Smollett",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Smólet"
     },
     {
-        "o":  "Silver",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Sílver"
+        "o": "Silver",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Sílver"
     },
     {
-        "o":  "Benbow",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Bénbou"
+        "o": "Benbow",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Bénbou"
     },
     {
-        "o":  "Billy Bones",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Bíli Bôuns"
+        "o": "Billy Bones",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Bíli Bôuns"
     },
     {
-        "o":  "Bones",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Bôuns"
+        "o": "Bones",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Bôuns"
     },
     {
-        "o":  "Pew",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Piú"
+        "o": "Pew",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Piú"
     },
     {
-        "o":  "Ben Gunn",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Ben Gâne"
+        "o": "Ben Gunn",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Ben Gâne"
     },
     {
-        "o":  "Israel Hands",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Israel Rénds"
+        "o": "Israel Hands",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Israel Rénds"
     },
     {
-        "o":  "Crossley",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Crósli"
+        "o": "Crossley",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Crósli"
     },
     {
-        "o":  "Jim",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Djim"
+        "o": "Jim",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Djim"
     },
     {
-        "o":  "jejum",
-        "l":  "pt",
-        "cat":  "silaba-tonica",
-        "c":  "jejúm"
+        "o": "jejum",
+        "l": "pt",
+        "cat": "silaba-tonica",
+        "c": "jejúm"
     },
     {
-        "o":  "Hodor",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Rôdor"
+        "o": "Hodor",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Rôdor"
     },
     {
-        "o":  "prorrogação",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "pro rrogação"
+        "o": "prorrogação",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "pro rrogação"
     },
     {
-        "o":  "quiproquó",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "quiprocó"
+        "o": "quiproquó",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "quiprocó"
     },
     {
-        "o":  "quiproquós",
-        "l":  "pt",
-        "cat":  "fonetica",
-        "c":  "quiprocós"
+        "o": "quiproquós",
+        "l": "pt",
+        "cat": "fonetica",
+        "c": "quiprocós"
     },
     {
-        "o":  "Wel",
-        "l":  "pt",
-        "cat":  "nome-proprio",
-        "c":  "Uel"
+        "o": "Wel",
+        "l": "pt",
+        "cat": "nome-proprio",
+        "c": "Uel"
     },
     {
-        "o":  "Shhh",
-        "c":  "xiu",
-        "l":  "pt",
-        "cat":  "onomatopeia"
+        "o": "Shhh",
+        "c": "xiu",
+        "l": "pt",
+        "cat": "onomatopeia"
     },
     {
-        "o":  "Shh",
-        "c":  "xiu",
-        "l":  "pt",
-        "cat":  "onomatopeia"
+        "o": "Shh",
+        "c": "xiu",
+        "l": "pt",
+        "cat": "onomatopeia"
     },
     {
-        "o":  "Sh",
-        "c":  "xiu",
-        "l":  "pt",
-        "cat":  "onomatopeia"
+        "o": "Sh",
+        "c": "xiu",
+        "l": "pt",
+        "cat": "onomatopeia"
     },
     {
-        "o":  "Nhac",
-        "c":  "nhaque",
-        "l":  "pt",
-        "cat":  "onomatopeia"
+        "o": "Nhac",
+        "c": "nhaque",
+        "l": "pt",
+        "cat": "onomatopeia"
     },
     {
-        "o":  "contramestre",
-        "c":  "contra mestre",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "contramestre",
+        "c": "contra mestre",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "contramestres",
-        "c":  "contra mestres",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "contramestres",
+        "c": "contra mestres",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "for",
-        "c":  "for",
-        "l":  "pt",
-        "cat":  "sem-troca"
+        "o": "for",
+        "c": "for",
+        "l": "pt",
+        "cat": "sem-troca"
     },
     {
-        "o":  "adormecer",
-        "c":  "adormecer",
-        "l":  "pt",
-        "cat":  "sem-troca"
+        "o": "adormecer",
+        "c": "adormecer",
+        "l": "pt",
+        "cat": "sem-troca"
     },
     {
-        "o":  "averiguo",
-        "c":  "averigúo",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "averiguo",
+        "c": "averigúo",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "fornico",
-        "c":  "forníco",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "fornico",
+        "c": "forníco",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "fornica",
-        "c":  "forníca",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "fornica",
+        "c": "forníca",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "fornicas",
-        "c":  "fornícas",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "fornicas",
+        "c": "fornícas",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "fornicam",
-        "c":  "fornícam",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "fornicam",
+        "c": "fornícam",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "guarnecem",
-        "c":  "guarnécem",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "guarnecem",
+        "c": "guarnécem",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "esculpidor",
-        "c":  "esculpi dor",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "esculpidor",
+        "c": "esculpi dor",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "esculpidores",
-        "c":  "esculpi dores",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "esculpidores",
+        "c": "esculpi dores",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "enrouquecida",
-        "c":  "enrrouquecida",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "enrouquecida",
+        "c": "enrrouquecida",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "enrouquecido",
-        "c":  "enrrouquecido",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "enrouquecido",
+        "c": "enrrouquecido",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "enrouquecidas",
-        "c":  "enrrouquecidas",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "enrouquecidas",
+        "c": "enrrouquecidas",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "enrouquecidos",
-        "c":  "enrrouquecidos",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "enrouquecidos",
+        "c": "enrrouquecidos",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "enrouquecer",
-        "c":  "enrrouquecer",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "enrouquecer",
+        "c": "enrrouquecer",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "enrouqueceu",
-        "c":  "enrrouqueceu",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "enrouqueceu",
+        "c": "enrrouqueceu",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "Jon",
-        "c":  "Djôn",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jon",
+        "c": "Djôn",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Arryn",
-        "c":  "Érin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Arryn",
+        "c": "Érin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "sufocam",
-        "c":  "sufócão",
-        "l":  "pt",
-        "cat":  "fonetica"
+        "o": "sufocam",
+        "c": "sufócão",
+        "l": "pt",
+        "cat": "fonetica"
     },
     {
-        "o":  "James",
-        "c":  "Jeims",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "James",
+        "c": "Jeims",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "John",
-        "c":  "Djôn",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "John",
+        "c": "Djôn",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Johnny",
-        "c":  "Joni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Johnny",
+        "c": "Joni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Robert",
-        "c":  "Róbert",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Robert",
+        "c": "Róbert",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bob",
-        "c":  "Bobe",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bob",
+        "c": "Bobe",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bobby",
-        "c":  "Bóbi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bobby",
+        "c": "Bóbi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Michael",
-        "c":  "Máicol",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Michael",
+        "c": "Máicol",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Mike",
-        "c":  "Máique",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Mike",
+        "c": "Máique",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "William",
-        "c":  "Uílian",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "William",
+        "c": "Uílian",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bill",
-        "c":  "Bíl",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bill",
+        "c": "Bíl",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Billy",
-        "c":  "Bíli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Billy",
+        "c": "Bíli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Willie",
-        "c":  "Uíli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Willie",
+        "c": "Uíli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Richard",
-        "c":  "Rítchard",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Richard",
+        "c": "Rítchard",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Joseph",
-        "c":  "Djôzef",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Joseph",
+        "c": "Djôzef",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Joe",
-        "c":  "Djôu",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Joe",
+        "c": "Djôu",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Thomas",
-        "c":  "Tómas",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Thomas",
+        "c": "Tómas",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Tommy",
-        "c":  "Tómi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Tommy",
+        "c": "Tómi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Charles",
-        "c":  "Tchárls",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Charles",
+        "c": "Tchárls",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Charlie",
-        "c":  "Tchárli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Charlie",
+        "c": "Tchárli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Christopher",
-        "c":  "Crístofer",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Christopher",
+        "c": "Crístofer",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Matthew",
-        "c":  "Méfiu",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Matthew",
+        "c": "Méfiu",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Anthony",
-        "c":  "Ântoni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Anthony",
+        "c": "Ântoni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Tony",
-        "c":  "Tôuni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Tony",
+        "c": "Tôuni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Mark",
-        "c":  "Márque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Mark",
+        "c": "Márque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Donald",
-        "c":  "Dónald",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Donald",
+        "c": "Dónald",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Steven",
-        "c":  "Stíven",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Steven",
+        "c": "Stíven",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Stephen",
-        "c":  "Stíven",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Stephen",
+        "c": "Stíven",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Steve",
-        "c":  "Stív",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Steve",
+        "c": "Stív",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Andrew",
-        "c":  "Ândru",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Andrew",
+        "c": "Ândru",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Andy",
-        "c":  "Êndi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Andy",
+        "c": "Êndi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Joshua",
-        "c":  "Djóchua",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Joshua",
+        "c": "Djóchua",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kenneth",
-        "c":  "Quênet",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kenneth",
+        "c": "Quênet",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kevin",
-        "c":  "Quévin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kevin",
+        "c": "Quévin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Brian",
-        "c":  "Bráian",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Brian",
+        "c": "Bráian",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bryan",
-        "c":  "Bráian",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bryan",
+        "c": "Bráian",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "George",
-        "c":  "Djordj",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "George",
+        "c": "Djordj",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Timothy",
-        "c":  "Tímoti",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Timothy",
+        "c": "Tímoti",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ronald",
-        "c":  "Rónald",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ronald",
+        "c": "Rónald",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ron",
-        "c":  "Rón",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ron",
+        "c": "Rón",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Edward",
-        "c":  "Éduard",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Edward",
+        "c": "Éduard",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Eddie",
-        "c":  "Edi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Eddie",
+        "c": "Edi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jason",
-        "c":  "Djêison",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jason",
+        "c": "Djêison",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jeffrey",
-        "c":  "Djéfri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jeffrey",
+        "c": "Djéfri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jeff",
-        "c":  "Jef",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jeff",
+        "c": "Jef",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ryan",
-        "c":  "Raian",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ryan",
+        "c": "Raian",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jacob",
-        "c":  "Jeicob",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jacob",
+        "c": "Jeicob",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jake",
-        "c":  "Jeique",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jake",
+        "c": "Jeique",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gary",
-        "c":  "Guéri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gary",
+        "c": "Guéri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Nicholas",
-        "c":  "Nícolas",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Nicholas",
+        "c": "Nícolas",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Nick",
-        "c":  "Níque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Nick",
+        "c": "Níque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Eric",
-        "c":  "Érique",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Eric",
+        "c": "Érique",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jonathan",
-        "c":  "Djônatan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jonathan",
+        "c": "Djônatan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Larry",
-        "c":  "Leri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Larry",
+        "c": "Leri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Justin",
-        "c":  "Djâstin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Justin",
+        "c": "Djâstin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Scott",
-        "c":  "Scót",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Scott",
+        "c": "Scót",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Brandon",
-        "c":  "Brêndon",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Brandon",
+        "c": "Brêndon",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Benjamin",
-        "c":  "Bêndjamin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Benjamin",
+        "c": "Bêndjamin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gregory",
-        "c":  "Grégori",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gregory",
+        "c": "Grégori",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Greg",
-        "c":  "Grégue",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Greg",
+        "c": "Grégue",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Frank",
-        "c":  "Frênque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Frank",
+        "c": "Frênque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Patrick",
-        "c":  "Pétrique",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Patrick",
+        "c": "Pétrique",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Raymond",
-        "c":  "Rêimond",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Raymond",
+        "c": "Rêimond",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ray",
-        "c":  "Rêi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ray",
+        "c": "Rêi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jack",
-        "c":  "Jeque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jack",
+        "c": "Jeque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dennis",
-        "c":  "Dénis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dennis",
+        "c": "Dénis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jerry",
-        "c":  "Djéri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jerry",
+        "c": "Djéri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Tyler",
-        "c":  "Táiler",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Tyler",
+        "c": "Táiler",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Aaron",
-        "c":  "Éron",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Aaron",
+        "c": "Éron",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Henry",
-        "c":  "Rênri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Henry",
+        "c": "Rênri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Nathan",
-        "c":  "Nêitan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Nathan",
+        "c": "Nêitan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Zachary",
-        "c":  "Zéquiri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Zachary",
+        "c": "Zéquiri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Peter",
-        "c":  "Píter",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Peter",
+        "c": "Píter",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Pete",
-        "c":  "Pít",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Pete",
+        "c": "Pít",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kyle",
-        "c":  "Cáil",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kyle",
+        "c": "Cáil",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Walter",
-        "c":  "Uólter",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Walter",
+        "c": "Uólter",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ethan",
-        "c":  "Ítan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ethan",
+        "c": "Ítan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jeremy",
-        "c":  "Djérêmi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jeremy",
+        "c": "Djérêmi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Harold",
-        "c":  "Rérold",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Harold",
+        "c": "Rérold",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Keith",
-        "c":  "Quít",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Keith",
+        "c": "Quít",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Roger",
-        "c":  "Ródjer",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Roger",
+        "c": "Ródjer",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Noah",
-        "c":  "Nôua",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Noah",
+        "c": "Nôua",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gerald",
-        "c":  "Djérald",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gerald",
+        "c": "Djérald",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Terry",
-        "c":  "Téri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Terry",
+        "c": "Téri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sean",
-        "c":  "Xón",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sean",
+        "c": "Xón",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Shawn",
-        "c":  "Xón",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Shawn",
+        "c": "Xón",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Austin",
-        "c":  "Óstin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Austin",
+        "c": "Óstin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lawrence",
-        "c":  "Lórens",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lawrence",
+        "c": "Lórens",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jesse",
-        "c":  "Djéssi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jesse",
+        "c": "Djéssi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dylan",
-        "c":  "Dílan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dylan",
+        "c": "Dílan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bruce",
-        "c":  "Brús",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bruce",
+        "c": "Brús",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Roy",
-        "c":  "Rói",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Roy",
+        "c": "Rói",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Randy",
-        "c":  "Rêndi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Randy",
+        "c": "Rêndi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Eugene",
-        "c":  "Iudjín",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Eugene",
+        "c": "Iudjín",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Vincent",
-        "c":  "Víncent",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Vincent",
+        "c": "Víncent",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Russell",
-        "c":  "Râssel",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Russell",
+        "c": "Râssel",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Elijah",
-        "c":  "Iláidja",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Elijah",
+        "c": "Iláidja",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Louis",
-        "c":  "Luis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Louis",
+        "c": "Luis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Phil",
-        "c":  "Fíl",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Phil",
+        "c": "Fíl",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jimmy",
-        "c":  "Djími",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jimmy",
+        "c": "Djími",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Luke",
-        "c":  "Lúque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Luke",
+        "c": "Lúque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Chris",
-        "c":  "Crís",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Chris",
+        "c": "Crís",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dave",
-        "c":  "Deiv",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dave",
+        "c": "Deiv",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Matt",
-        "c":  "Met",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Matt",
+        "c": "Met",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Josh",
-        "c":  "Djoche",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Josh",
+        "c": "Djoche",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Oliver",
-        "c":  "Óliver",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Oliver",
+        "c": "Óliver",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Mason",
-        "c":  "Mêison",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Mason",
+        "c": "Mêison",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Liam",
-        "c":  "Líam",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Liam",
+        "c": "Líam",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Logan",
-        "c":  "Lôgan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Logan",
+        "c": "Lôgan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Owen",
-        "c":  "Ôuen",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Owen",
+        "c": "Ôuen",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Caleb",
-        "c":  "Quêileb",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Caleb",
+        "c": "Quêileb",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Isaac",
-        "c":  "Áizac",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Isaac",
+        "c": "Áizac",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hunter",
-        "c":  "Rânter",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hunter",
+        "c": "Rânter",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Connor",
-        "c":  "Cónor",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Connor",
+        "c": "Cónor",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gavin",
-        "c":  "Guévin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gavin",
+        "c": "Guévin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Chase",
-        "c":  "Tchêis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Chase",
+        "c": "Tchêis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Blake",
-        "c":  "Blêique",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Blake",
+        "c": "Blêique",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Spencer",
-        "c":  "Spênser",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Spencer",
+        "c": "Spênser",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Travis",
-        "c":  "Trévis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Travis",
+        "c": "Trévis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Trevor",
-        "c":  "Tréver",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Trevor",
+        "c": "Tréver",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Derek",
-        "c":  "Dérique",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Derek",
+        "c": "Dérique",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Cody",
-        "c":  "Côudi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Cody",
+        "c": "Côudi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Grant",
-        "c":  "Grent",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Grant",
+        "c": "Grent",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Shane",
-        "c":  "Xein",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Shane",
+        "c": "Xein",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Troy",
-        "c":  "Trói",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Troy",
+        "c": "Trói",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dean",
-        "c":  "Dín",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dean",
+        "c": "Dín",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Neil",
-        "c":  "Níl",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Neil",
+        "c": "Níl",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Glenn",
-        "c":  "Glén",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Glenn",
+        "c": "Glén",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Craig",
-        "c":  "Crêig",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Craig",
+        "c": "Crêig",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Todd",
-        "c":  "Tod",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Todd",
+        "c": "Tod",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Earl",
-        "c":  "Arle",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Earl",
+        "c": "Arle",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Howard",
-        "c":  "Ráuard",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Howard",
+        "c": "Ráuard",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Herbert",
-        "c":  "Rârbert",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Herbert",
+        "c": "Rârbert",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lloyd",
-        "c":  "Loide",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lloyd",
+        "c": "Loide",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Floyd",
-        "c":  "Flóid",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Floyd",
+        "c": "Flóid",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Clyde",
-        "c":  "Cláid",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Clyde",
+        "c": "Cláid",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Duke",
-        "c":  "Diúque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Duke",
+        "c": "Diúque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ernest",
-        "c":  "Ârnest",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ernest",
+        "c": "Ârnest",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Stanley",
-        "c":  "Sténli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Stanley",
+        "c": "Sténli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Leonard",
-        "c":  "Lénard",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Leonard",
+        "c": "Lénard",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Francis",
-        "c":  "Frênsis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Francis",
+        "c": "Frênsis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Chuck",
-        "c":  "Tchâque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Chuck",
+        "c": "Tchâque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hank",
-        "c":  "Rénque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hank",
+        "c": "Rénque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Buck",
-        "c":  "Bâque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Buck",
+        "c": "Bâque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Clint",
-        "c":  "Clínt",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Clint",
+        "c": "Clínt",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Rick",
-        "c":  "Ríque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Rick",
+        "c": "Ríque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ricky",
-        "c":  "Ríqui",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ricky",
+        "c": "Ríqui",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Mary",
-        "c":  "Méri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Mary",
+        "c": "Méri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jennifer",
-        "c":  "Djénifer",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jennifer",
+        "c": "Djénifer",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jenny",
-        "c":  "Jeni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jenny",
+        "c": "Jeni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Elizabeth",
-        "c":  "Ilízabet",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Elizabeth",
+        "c": "Ilízabet",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Liz",
-        "c":  "Líz",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Liz",
+        "c": "Líz",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Susan",
-        "c":  "Súzan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Susan",
+        "c": "Súzan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jessica",
-        "c":  "Djéssica",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jessica",
+        "c": "Djéssica",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Karen",
-        "c":  "Queren",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Karen",
+        "c": "Queren",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Nancy",
-        "c":  "Nénsi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Nancy",
+        "c": "Nénsi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Betty",
-        "c":  "Beti",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Betty",
+        "c": "Beti",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Margaret",
-        "c":  "Márgaret",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Margaret",
+        "c": "Márgaret",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Maggie",
-        "c":  "Mégui",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Maggie",
+        "c": "Mégui",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ashley",
-        "c":  "Echli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ashley",
+        "c": "Echli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kimberly",
-        "c":  "Quimberli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kimberly",
+        "c": "Quimberli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Emily",
-        "c":  "Émili",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Emily",
+        "c": "Émili",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Donna",
-        "c":  "Dóna",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Donna",
+        "c": "Dóna",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dorothy",
-        "c":  "Dóroti",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dorothy",
+        "c": "Dóroti",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Stephanie",
-        "c":  "Stéfani",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Stephanie",
+        "c": "Stéfani",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Becky",
-        "c":  "Béqui",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Becky",
+        "c": "Béqui",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sharon",
-        "c":  "Xéron",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sharon",
+        "c": "Xéron",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Cynthia",
-        "c":  "Síntia",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Cynthia",
+        "c": "Síntia",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kathleen",
-        "c":  "Quétlin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kathleen",
+        "c": "Quétlin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Amy",
-        "c":  "Êimi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Amy",
+        "c": "Êimi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Shirley",
-        "c":  "Xârli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Shirley",
+        "c": "Xârli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Helen",
-        "c":  "Rélen",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Helen",
+        "c": "Rélen",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Katherine",
-        "c":  "Quéterin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Katherine",
+        "c": "Quéterin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Catherine",
-        "c":  "Quéterin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Catherine",
+        "c": "Quéterin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kathy",
-        "c":  "Quéti",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kathy",
+        "c": "Quéti",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Christine",
-        "c":  "Cristín",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Christine",
+        "c": "Cristín",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Rachel",
-        "c":  "Rêitchel",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Rachel",
+        "c": "Rêitchel",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Carolyn",
-        "c":  "Quérolin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Carolyn",
+        "c": "Quérolin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Janet",
-        "c":  "Djénet",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Janet",
+        "c": "Djénet",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Heather",
-        "c":  "Réder",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Heather",
+        "c": "Réder",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Diane",
-        "c":  "Daián",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Diane",
+        "c": "Daián",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Julie",
-        "c":  "Djúli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Julie",
+        "c": "Djúli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Joyce",
-        "c":  "Jóice",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Joyce",
+        "c": "Jóice",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kelly",
-        "c":  "Quéli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kelly",
+        "c": "Quéli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lauren",
-        "c":  "Lóren",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lauren",
+        "c": "Lóren",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Joan",
-        "c":  "Jôun",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Joan",
+        "c": "Jôun",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Evelyn",
-        "c":  "Évelin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Evelyn",
+        "c": "Évelin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Judith",
-        "c":  "Djúdit",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Judith",
+        "c": "Djúdit",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Judy",
-        "c":  "Djúdi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Judy",
+        "c": "Djúdi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Megan",
-        "c":  "Mégan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Megan",
+        "c": "Mégan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Cheryl",
-        "c":  "Xéril",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Cheryl",
+        "c": "Xéril",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hannah",
-        "c":  "Réna",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hannah",
+        "c": "Réna",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jacqueline",
-        "c":  "Djéquelin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jacqueline",
+        "c": "Djéquelin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Frances",
-        "c":  "Frênces",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Frances",
+        "c": "Frênces",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kathryn",
-        "c":  "Quétrin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kathryn",
+        "c": "Quétrin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Janice",
-        "c":  "Djénis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Janice",
+        "c": "Djénis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Madison",
-        "c":  "Médison",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Madison",
+        "c": "Médison",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Abigail",
-        "c":  "Ébiguêil",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Abigail",
+        "c": "Ébiguêil",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Abby",
-        "c":  "Ebi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Abby",
+        "c": "Ebi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Grace",
-        "c":  "Grêis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Grace",
+        "c": "Grêis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Amber",
-        "c":  "Êmber",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Amber",
+        "c": "Êmber",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Marilyn",
-        "c":  "Mérilin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Marilyn",
+        "c": "Mérilin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Beverly",
-        "c":  "Bêverli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Beverly",
+        "c": "Bêverli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Brittany",
-        "c":  "Brítani",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Brittany",
+        "c": "Brítani",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Natalie",
-        "c":  "Nétali",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Natalie",
+        "c": "Nétali",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Charlotte",
-        "c":  "Xárlot",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Charlotte",
+        "c": "Xárlot",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kayla",
-        "c":  "Quêila",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kayla",
+        "c": "Quêila",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jane",
-        "c":  "Djêine",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jane",
+        "c": "Djêine",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wendy",
-        "c":  "Uêndi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wendy",
+        "c": "Uêndi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lily",
-        "c":  "Líli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lily",
+        "c": "Líli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Molly",
-        "c":  "Móli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Molly",
+        "c": "Móli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sally",
-        "c":  "Séli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sally",
+        "c": "Séli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Peggy",
-        "c":  "Pégui",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Peggy",
+        "c": "Pégui",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Daisy",
-        "c":  "Dêizi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Daisy",
+        "c": "Dêizi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Holly",
-        "c":  "Róli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Holly",
+        "c": "Róli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ellie",
-        "c":  "Éli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ellie",
+        "c": "Éli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Chloe",
-        "c":  "Clôui",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Chloe",
+        "c": "Clôui",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Audrey",
-        "c":  "Ódri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Audrey",
+        "c": "Ódri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Claire",
-        "c":  "Cler",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Claire",
+        "c": "Cler",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hope",
-        "c":  "Rôup",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hope",
+        "c": "Rôup",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Faith",
-        "c":  "Fêit",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Faith",
+        "c": "Fêit",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Tracy",
-        "c":  "Trêici",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Tracy",
+        "c": "Trêici",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Stacy",
-        "c":  "Stêici",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Stacy",
+        "c": "Stêici",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lucy",
-        "c":  "Lúci",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lucy",
+        "c": "Lúci",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Harper",
-        "c":  "Rárper",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Harper",
+        "c": "Rárper",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Avery",
-        "c":  "Êiveri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Avery",
+        "c": "Êiveri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Scarlett",
-        "c":  "Scárlet",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Scarlett",
+        "c": "Scárlet",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hailey",
-        "c":  "Rêili",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hailey",
+        "c": "Rêili",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Madeline",
-        "c":  "Médelin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Madeline",
+        "c": "Médelin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sophie",
-        "c":  "Sôufi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sophie",
+        "c": "Sôufi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sadie",
-        "c":  "Seidi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sadie",
+        "c": "Seidi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Paige",
-        "c":  "Pêidj",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Paige",
+        "c": "Pêidj",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Brooke",
-        "c":  "Brúque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Brooke",
+        "c": "Brúque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Shelby",
-        "c":  "Xélbi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Shelby",
+        "c": "Xélbi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Courtney",
-        "c":  "Córtni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Courtney",
+        "c": "Córtni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Whitney",
-        "c":  "Uítni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Whitney",
+        "c": "Uítni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Tiffany",
-        "c":  "Tífani",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Tiffany",
+        "c": "Tífani",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dolly",
-        "c":  "Dóli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dolly",
+        "c": "Dóli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Marge",
-        "c":  "Mardj",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Marge",
+        "c": "Mardj",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gwen",
-        "c":  "Guene",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gwen",
+        "c": "Guene",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Meg",
-        "c":  "Megue",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Meg",
+        "c": "Megue",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Beth",
-        "c":  "Bete",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Beth",
+        "c": "Bete",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jill",
-        "c":  "Djíl",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jill",
+        "c": "Djíl",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Joy",
-        "c":  "Djói",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Joy",
+        "c": "Djói",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dawn",
-        "c":  "Don",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dawn",
+        "c": "Don",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "April",
-        "c":  "Êipril",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "April",
+        "c": "Êipril",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ivy",
-        "c":  "Aivi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ivy",
+        "c": "Aivi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hazel",
-        "c":  "Rêizel",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hazel",
+        "c": "Rêizel",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Violet",
-        "c":  "Váiolet",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Violet",
+        "c": "Váiolet",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Pearl",
-        "c":  "Pârl",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Pearl",
+        "c": "Pârl",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ruby",
-        "c":  "Rúbi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ruby",
+        "c": "Rúbi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bonnie",
-        "c":  "Bóni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bonnie",
+        "c": "Bóni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Connie",
-        "c":  "Cóni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Connie",
+        "c": "Cóni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lori",
-        "c":  "Lóri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lori",
+        "c": "Lóri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sherry",
-        "c":  "Xéri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sherry",
+        "c": "Xéri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Terri",
-        "c":  "Téri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Terri",
+        "c": "Téri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Penny",
-        "c":  "Pêni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Penny",
+        "c": "Pêni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Smith",
-        "c":  "Smít",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Smith",
+        "c": "Smít",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Johnson",
-        "c":  "Jonson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Johnson",
+        "c": "Jonson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Williams",
-        "c":  "Uílians",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Williams",
+        "c": "Uílians",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Brown",
-        "c":  "Braun",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Brown",
+        "c": "Braun",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jones",
-        "c":  "Djôuns",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jones",
+        "c": "Djôuns",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Miller",
-        "c":  "Míler",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Miller",
+        "c": "Míler",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Davis",
-        "c":  "Dêivis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Davis",
+        "c": "Dêivis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wilson",
-        "c":  "Uílson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wilson",
+        "c": "Uílson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Anderson",
-        "c":  "Ânderson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Anderson",
+        "c": "Ânderson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Taylor",
-        "c":  "Teilor",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Taylor",
+        "c": "Teilor",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Moore",
-        "c":  "Mur",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Moore",
+        "c": "Mur",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jackson",
-        "c":  "Djékson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jackson",
+        "c": "Djékson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lee",
-        "c":  "Li",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lee",
+        "c": "Li",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Thompson",
-        "c":  "Tómpson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Thompson",
+        "c": "Tómpson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "White",
-        "c":  "Uaite",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "White",
+        "c": "Uaite",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Harris",
-        "c":  "Réris",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Harris",
+        "c": "Réris",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Clark",
-        "c":  "Clárque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Clark",
+        "c": "Clárque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lewis",
-        "c":  "Lúis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lewis",
+        "c": "Lúis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Robinson",
-        "c":  "Róbinson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Robinson",
+        "c": "Róbinson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Walker",
-        "c":  "Uóker",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Walker",
+        "c": "Uóker",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Young",
-        "c":  "Iângue",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Young",
+        "c": "Iângue",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Allen",
-        "c":  "Élen",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Allen",
+        "c": "Élen",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "King",
-        "c":  "Quíngue",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "King",
+        "c": "Quíngue",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wright",
-        "c":  "Raite",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wright",
+        "c": "Raite",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hill",
-        "c":  "Ríl",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hill",
+        "c": "Ríl",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Green",
-        "c":  "Grín",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Green",
+        "c": "Grín",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Adams",
-        "c":  "Édams",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Adams",
+        "c": "Édams",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Baker",
-        "c":  "Bêiker",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Baker",
+        "c": "Bêiker",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Carter",
-        "c":  "Cárter",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Carter",
+        "c": "Cárter",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Mitchell",
-        "c":  "Mítchel",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Mitchell",
+        "c": "Mítchel",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Roberts",
-        "c":  "Róberts",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Roberts",
+        "c": "Róberts",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Turner",
-        "c":  "Târner",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Turner",
+        "c": "Târner",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Phillips",
-        "c":  "Fílips",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Phillips",
+        "c": "Fílips",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Campbell",
-        "c":  "Câmbel",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Campbell",
+        "c": "Câmbel",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Parker",
-        "c":  "Párker",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Parker",
+        "c": "Párker",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Evans",
-        "c":  "Évans",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Evans",
+        "c": "Évans",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Edwards",
-        "c":  "Éduards",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Edwards",
+        "c": "Éduards",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Collins",
-        "c":  "Cólins",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Collins",
+        "c": "Cólins",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Stewart",
-        "c":  "Stiúart",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Stewart",
+        "c": "Stiúart",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Morris",
-        "c":  "Móris",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Morris",
+        "c": "Móris",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Rogers",
-        "c":  "Ródjers",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Rogers",
+        "c": "Ródjers",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Reed",
-        "c":  "Ríd",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Reed",
+        "c": "Ríd",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Cook",
-        "c":  "Cúque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Cook",
+        "c": "Cúque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bell",
-        "c":  "Bél",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bell",
+        "c": "Bél",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Murphy",
-        "c":  "Mârfi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Murphy",
+        "c": "Mârfi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bailey",
-        "c":  "Bêili",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bailey",
+        "c": "Bêili",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Cooper",
-        "c":  "Cúper",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Cooper",
+        "c": "Cúper",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Richardson",
-        "c":  "Rítchardson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Richardson",
+        "c": "Rítchardson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Cox",
-        "c":  "Cócs",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Cox",
+        "c": "Cócs",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ward",
-        "c":  "Uórd",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ward",
+        "c": "Uórd",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Peterson",
-        "c":  "Píterson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Peterson",
+        "c": "Píterson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gray",
-        "c":  "Grêi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gray",
+        "c": "Grêi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Brooks",
-        "c":  "Brúcs",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Brooks",
+        "c": "Brúcs",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sanders",
-        "c":  "Sénders",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sanders",
+        "c": "Sénders",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Price",
-        "c":  "Práis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Price",
+        "c": "Práis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bennett",
-        "c":  "Bénet",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bennett",
+        "c": "Bénet",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wood",
-        "c":  "Uúd",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wood",
+        "c": "Uúd",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Barnes",
-        "c":  "Bárns",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Barnes",
+        "c": "Bárns",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Henderson",
-        "c":  "Rênderson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Henderson",
+        "c": "Rênderson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Coleman",
-        "c":  "Côulman",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Coleman",
+        "c": "Côulman",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jenkins",
-        "c":  "Djênquins",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jenkins",
+        "c": "Djênquins",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Perry",
-        "c":  "Péri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Perry",
+        "c": "Péri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Powell",
-        "c":  "Páuel",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Powell",
+        "c": "Páuel",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Patterson",
-        "c":  "Péterson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Patterson",
+        "c": "Péterson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hughes",
-        "c":  "Riús",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hughes",
+        "c": "Riús",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Butler",
-        "c":  "Bâtler",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Butler",
+        "c": "Bâtler",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Simmons",
-        "c":  "Símons",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Simmons",
+        "c": "Símons",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Foster",
-        "c":  "Fóster",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Foster",
+        "c": "Fóster",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bryant",
-        "c":  "Bráiant",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bryant",
+        "c": "Bráiant",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Griffin",
-        "c":  "Grífin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Griffin",
+        "c": "Grífin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hayes",
-        "c":  "Rêis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hayes",
+        "c": "Rêis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Myers",
-        "c":  "Máiers",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Myers",
+        "c": "Máiers",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ford",
-        "c":  "Fórd",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ford",
+        "c": "Fórd",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hamilton",
-        "c":  "Rémilton",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hamilton",
+        "c": "Rémilton",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Graham",
-        "c":  "Grêiam",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Graham",
+        "c": "Grêiam",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sullivan",
-        "c":  "Sâlivan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sullivan",
+        "c": "Sâlivan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wallace",
-        "c":  "Uólas",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wallace",
+        "c": "Uólas",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "West",
-        "c":  "Uést",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "West",
+        "c": "Uést",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Owens",
-        "c":  "Ôuens",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Owens",
+        "c": "Ôuens",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Reynolds",
-        "c":  "Rênolds",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Reynolds",
+        "c": "Rênolds",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Fisher",
-        "c":  "Fícher",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Fisher",
+        "c": "Fícher",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ellis",
-        "c":  "Élis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ellis",
+        "c": "Élis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Harrison",
-        "c":  "Rérison",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Harrison",
+        "c": "Rérison",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gibson",
-        "c":  "Guíbson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gibson",
+        "c": "Guíbson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Marshall",
-        "c":  "Márchal",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Marshall",
+        "c": "Márchal",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wells",
-        "c":  "Uéls",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wells",
+        "c": "Uéls",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Snyder",
-        "c":  "Snáider",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Snyder",
+        "c": "Snáider",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Black",
-        "c":  "Bléque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Black",
+        "c": "Bléque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Shaw",
-        "c":  "Xó",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Shaw",
+        "c": "Xó",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Palmer",
-        "c":  "Pálmer",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Palmer",
+        "c": "Pálmer",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Knight",
-        "c":  "Náit",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Knight",
+        "c": "Náit",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Stone",
-        "c":  "Stôun",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Stone",
+        "c": "Stôun",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lane",
-        "c":  "Lêin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lane",
+        "c": "Lêin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hunt",
-        "c":  "Rânt",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hunt",
+        "c": "Rânt",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Fox",
-        "c":  "Fócs",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Fox",
+        "c": "Fócs",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Rice",
-        "c":  "Ráis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Rice",
+        "c": "Ráis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hudson",
-        "c":  "Râdson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hudson",
+        "c": "Râdson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Doyle",
-        "c":  "Dóil",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Doyle",
+        "c": "Dóil",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Austen",
-        "c":  "Óstin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Austen",
+        "c": "Óstin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Twain",
-        "c":  "Tuêin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Twain",
+        "c": "Tuêin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Poe",
-        "c":  "Pôu",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Poe",
+        "c": "Pôu",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Faulkner",
-        "c":  "Fóquiner",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Faulkner",
+        "c": "Fóquiner",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Orwell",
-        "c":  "Óruel",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Orwell",
+        "c": "Óruel",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Rowling",
-        "c":  "Rôuling",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Rowling",
+        "c": "Rôuling",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Christie",
-        "c":  "Crísti",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Christie",
+        "c": "Crísti",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Darwin",
-        "c":  "Dáruin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Darwin",
+        "c": "Dáruin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lincoln",
-        "c":  "Líncon",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lincoln",
+        "c": "Líncon",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kennedy",
-        "c":  "Quénedi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kennedy",
+        "c": "Quénedi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gates",
-        "c":  "Gêits",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gates",
+        "c": "Gêits",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Murray",
-        "c":  "Mârrei",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Murray",
+        "c": "Mârrei",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hart",
-        "c":  "Rárt",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hart",
+        "c": "Rárt",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wolfe",
-        "c":  "Uúlf",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wolfe",
+        "c": "Uúlf",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dawson",
-        "c":  "Dóson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dawson",
+        "c": "Dóson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Crawford",
-        "c":  "Cróford",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Crawford",
+        "c": "Cróford",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Fletcher",
-        "c":  "Flétcher",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Fletcher",
+        "c": "Flétcher",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Holland",
-        "c":  "Rólend",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Holland",
+        "c": "Rólend",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hopkins",
-        "c":  "Rópquins",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hopkins",
+        "c": "Rópquins",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lawson",
-        "c":  "Lóson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lawson",
+        "c": "Lóson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bishop",
-        "c":  "Bíchop",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bishop",
+        "c": "Bíchop",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Chapman",
-        "c":  "Tchépman",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Chapman",
+        "c": "Tchépman",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Webb",
-        "c":  "Uéb",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Webb",
+        "c": "Uéb",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Porter",
-        "c":  "Pórter",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Porter",
+        "c": "Pórter",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Jefferson",
-        "c":  "Djéferson",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Jefferson",
+        "c": "Djéferson",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Monroe",
-        "c":  "Monrrôu",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Monroe",
+        "c": "Monrrôu",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Franklin",
-        "c":  "Frênclin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Franklin",
+        "c": "Frênclin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Roosevelt",
-        "c":  "Rôuzevelt",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Roosevelt",
+        "c": "Rôuzevelt",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Nixon",
-        "c":  "Níxon",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Nixon",
+        "c": "Níxon",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Reagan",
-        "c":  "Rêigan",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Reagan",
+        "c": "Rêigan",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bush",
-        "c":  "Búch",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bush",
+        "c": "Búch",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Trump",
-        "c":  "Trâmp",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Trump",
+        "c": "Trâmp",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Presley",
-        "c":  "Présli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Presley",
+        "c": "Présli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lennon",
-        "c":  "Lénon",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lennon",
+        "c": "Lénon",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "McCartney",
-        "c":  "Macártni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "McCartney",
+        "c": "Macártni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Spielberg",
-        "c":  "Spílberg",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Spielberg",
+        "c": "Spílberg",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Stark",
-        "c":  "Stárque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Stark",
+        "c": "Stárque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Lannister",
-        "c":  "Lénister",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Lannister",
+        "c": "Lénister",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Targaryen",
-        "c":  "Targérien",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Targaryen",
+        "c": "Targérien",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Winterfell",
-        "c":  "Uínterfél",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Winterfell",
+        "c": "Uínterfél",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Baratheon",
-        "c":  "Barátion",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Baratheon",
+        "c": "Barátion",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Greyjoy",
-        "c":  "Grêidjói",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Greyjoy",
+        "c": "Grêidjói",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Tully",
-        "c":  "Tâli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Tully",
+        "c": "Tâli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Joffrey",
-        "c":  "Djófri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Joffrey",
+        "c": "Djófri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Theon",
-        "c":  "Tíon",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Theon",
+        "c": "Tíon",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Samwell",
-        "c":  "Sémuel",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Samwell",
+        "c": "Sémuel",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Tarly",
-        "c":  "Tárli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Tarly",
+        "c": "Tárli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Brienne",
-        "c":  "Briên",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Brienne",
+        "c": "Briên",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Varys",
-        "c":  "Vêris",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Varys",
+        "c": "Vêris",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Tyrion",
-        "c":  "Tírion",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Tyrion",
+        "c": "Tírion",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Cersei",
-        "c":  "Sérsei",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Cersei",
+        "c": "Sérsei",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Daenerys",
-        "c":  "Deinéris",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Daenerys",
+        "c": "Deinéris",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Robb",
-        "c":  "Rób",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Robb",
+        "c": "Rób",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Arya",
-        "c":  "Ária",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Arya",
+        "c": "Ária",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dumbledore",
-        "c":  "Dâmbôldor",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dumbledore",
+        "c": "Dâmbôldor",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Voldemort",
-        "c":  "Vóldemor",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Voldemort",
+        "c": "Vóldemor",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Weasley",
-        "c":  "Uízli",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Weasley",
+        "c": "Uízli",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Potter",
-        "c":  "Póter",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Potter",
+        "c": "Póter",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hogwarts",
-        "c":  "Rógüorts",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hogwarts",
+        "c": "Rógüorts",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gryffindor",
-        "c":  "Grífindor",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gryffindor",
+        "c": "Grífindor",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Slytherin",
-        "c":  "Slíderin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Slytherin",
+        "c": "Slíderin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gatsby",
-        "c":  "Guétsbi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gatsby",
+        "c": "Guétsbi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Heathcliff",
-        "c":  "Rítclif",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Heathcliff",
+        "c": "Rítclif",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Darcy",
-        "c":  "Dárci",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Darcy",
+        "c": "Dárci",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Bennet",
-        "c":  "Bénet",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Bennet",
+        "c": "Bénet",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Scrooge",
-        "c":  "Scrúdj",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Scrooge",
+        "c": "Scrúdj",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Huckleberry",
-        "c":  "Râquelberri",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Huckleberry",
+        "c": "Râquelberri",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sawyer",
-        "c":  "Sóier",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sawyer",
+        "c": "Sóier",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "London",
-        "c":  "Lândon",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "London",
+        "c": "Lândon",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Chicago",
-        "c":  "Xicágou",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Chicago",
+        "c": "Xicágou",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Boston",
-        "c":  "Bóston",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Boston",
+        "c": "Bóston",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Seattle",
-        "c":  "Siétol",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Seattle",
+        "c": "Siétol",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Liverpool",
-        "c":  "Líverpul",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Liverpool",
+        "c": "Líverpul",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Manchester",
-        "c":  "Mêntchester",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Manchester",
+        "c": "Mêntchester",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Edinburgh",
-        "c":  "Édinbâra",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Edinburgh",
+        "c": "Édinbâra",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Dublin",
-        "c":  "Dâblin",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Dublin",
+        "c": "Dâblin",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Scotland",
-        "c":  "Scótland",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Scotland",
+        "c": "Scótland",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wales",
-        "c":  "Uêils",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wales",
+        "c": "Uêils",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Kentucky",
-        "c":  "Quentâqui",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Kentucky",
+        "c": "Quentâqui",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ohio",
-        "c":  "Ouáiou",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ohio",
+        "c": "Ouáiou",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Detroit",
-        "c":  "Ditróit",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Detroit",
+        "c": "Ditróit",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Houston",
-        "c":  "Ríuston",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Houston",
+        "c": "Ríuston",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Phoenix",
-        "c":  "Fínix",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Phoenix",
+        "c": "Fínix",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Portland",
-        "c":  "Pórtland",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Portland",
+        "c": "Pórtland",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Nashville",
-        "c":  "Néchvil",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Nashville",
+        "c": "Néchvil",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Memphis",
-        "c":  "Mênfis",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Memphis",
+        "c": "Mênfis",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Vegas",
-        "c":  "Vêigas",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Vegas",
+        "c": "Vêigas",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Brighton",
-        "c":  "Bráiton",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Brighton",
+        "c": "Bráiton",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Yorkshire",
-        "c":  "Iórquexer",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Yorkshire",
+        "c": "Iórquexer",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sherwood",
-        "c":  "Xêruud",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sherwood",
+        "c": "Xêruud",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Baker Street",
-        "c":  "Bêiker Strít",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Baker Street",
+        "c": "Bêiker Strít",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "New Jersey",
-        "c":  "Niu Djârsi",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "New Jersey",
+        "c": "Niu Djârsi",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "New Orleans",
-        "c":  "Niu Órlins",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "New Orleans",
+        "c": "Niu Órlins",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "San Francisco",
-        "c":  "Sén Franssísco",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "San Francisco",
+        "c": "Sén Franssísco",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Los Angeles",
-        "c":  "Lós Ândjeles",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Los Angeles",
+        "c": "Lós Ândjeles",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Times Square",
-        "c":  "Táims Scuér",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Times Square",
+        "c": "Táims Scuér",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wall Street",
-        "c":  "Uól Strít",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wall Street",
+        "c": "Uól Strít",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Central Park",
-        "c":  "Séntral Párque",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Central Park",
+        "c": "Séntral Párque",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "EUA",
-        "c":  "Estados Unidos",
-        "l":  "pt",
-        "cat":  "sigla"
+        "o": "EUA",
+        "c": "Estados Unidos",
+        "l": "pt",
+        "cat": "sigla"
     },
     {
-        "o":  "gracias",
-        "c":  "grácias",
-        "l":  "pt",
-        "cat":  "estrangeirismo-espanhol"
+        "o": "gracias",
+        "c": "grácias",
+        "l": "pt",
+        "cat": "estrangeirismo-espanhol"
     },
     {
-        "o":  "Carl",
-        "c":  "Karl",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Carl",
+        "c": "Karl",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Ann",
-        "c":  "Ane",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Ann",
+        "c": "Ane",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Danny",
-        "c":  "Dênni",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Danny",
+        "c": "Dênni",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Sam",
-        "c":  "Samm",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Sam",
+        "c": "Samm",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wayne",
-        "c":  "Uaine",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wayne",
+        "c": "Uaine",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Wyatt",
-        "c":  "Uaiate",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Wyatt",
+        "c": "Uaiate",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Katie",
-        "c":  "Keiti",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Katie",
+        "c": "Keiti",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Hispaniola",
-        "c":  "Ispaniôla",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Hispaniola",
+        "c": "Ispaniôla",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "o":  "Gunn",
-        "c":  "Gâne",
-        "l":  "en",
-        "cat":  "nome"
+        "o": "Gunn",
+        "c": "Gâne",
+        "l": "en",
+        "cat": "nome"
     },
     {
-        "ov":  "Jon",
-        "c":  "Jon",
-        "l":  "en",
-        "cat":  "nome",
-        "v":  "offline"
+        "ov": "Jon",
+        "c": "Jon",
+        "l": "en",
+        "cat": "nome",
+        "v": "offline"
     },
     {
-        "ov":  "Robb",
-        "c":  "Rob",
-        "l":  "en",
-        "cat":  "nome",
-        "v":  "offline"
+        "ov": "Robb",
+        "c": "Rob",
+        "l": "en",
+        "cat": "nome",
+        "v": "offline"
     },
     {
-        "ov":  "Dothraki",
-        "c":  "Dotráqui",
-        "l":  "en",
-        "cat":  "nome",
-        "v":  "offline"
+        "ov": "Dothraki",
+        "c": "Dotráqui",
+        "l": "en",
+        "cat": "nome",
+        "v": "offline"
     },
     {
-        "ov":  "Dothrakis",
-        "c":  "Dotráquis",
-        "l":  "en",
-        "cat":  "nome",
-        "v":  "offline"
+        "ov": "Dothrakis",
+        "c": "Dotráquis",
+        "l": "en",
+        "cat": "nome",
+        "v": "offline"
     },
     {
-        "ov":  "portinha",
-        "c":  "portinha",
-        "l":  "pt",
-        "cat":  "diminutivo",
-        "v":  "online"
+        "ov": "portinha",
+        "c": "portinha",
+        "l": "pt",
+        "cat": "diminutivo",
+        "v": "online"
     },
     {
-        "ov":  "portinhas",
-        "c":  "portinhas",
-        "l":  "pt",
-        "cat":  "diminutivo",
-        "v":  "online"
+        "ov": "portinhas",
+        "c": "portinhas",
+        "l": "pt",
+        "cat": "diminutivo",
+        "v": "online"
     },
     {
-        "o":  "acetilsalicílico",
-        "c":  "acetil salicílico",
-        "l":  "pt",
-        "cat":  "termo"
+        "o": "acetilsalicílico",
+        "c": "acetil salicílico",
+        "l": "pt",
+        "cat": "termo"
+    },
+    {
+        "o": "some",
+        "c": "sóme",
+        "l": "pt",
+        "cat": "verbo"
+    },
+    {
+        "o": "Some",
+        "c": "Sóme",
+        "l": "pt",
+        "cat": "verbo"
+    },
+    {
+        "o": "tristonha",
+        "c": "tristônha",
+        "l": "pt",
+        "cat": "vogal-fechada"
+    },
+    {
+        "o": "Cheshire",
+        "c": "Tchéxir",
+        "l": "pt",
+        "cat": "estrangeirismo-ingles"
+    },
+    {
+        "o": "Où est ma chatte",
+        "c": "U é ma chát",
+        "l": "pt",
+        "cat": "estrangeirismo-frances"
     }
 ]
